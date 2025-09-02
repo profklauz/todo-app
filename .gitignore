@@ -1,0 +1,39 @@
+# Dependency directories
+/vendor/
+/node_modules/
+
+# Environment files
+.env
+*.env
+
+# Logs
+*.log
+
+# System Files
+.DS_Store
+Thumbs.db
+
+# Editor directories and files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Database
+*.sql
+*.sqlite
+
+# Cache
+/cache/
+
+# Uploads directory
+/uploads/
+
+# Local configuration
+config/database.php
+
+# Composer
+composer.lock
+
+# OS generated files
+.DS_Store
